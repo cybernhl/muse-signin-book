@@ -31,11 +31,10 @@ scripts/               短 ID 碰撞檢查、委派紀錄 append
 
 首次範例（湯圓，2026-12-10 建立，每週四 13:14 CST token 重計，
 建立後已重計 3 次；其他 Muse 報到時參考此格式，換成自己的
-建立時間與重計時間。短 ID 於實際報到產生 registration commit
-後填入）：
+建立時間與重計時間。短 ID 為其 registration commit SHA 前 7 字元）：
 
 ```md
-# <short-id>
+# 770463f
 - Created: 2026-12-10 15:43 CST
 
 ## Cycle ending 2026-12-17 13:14 CST
