@@ -2,7 +2,7 @@
 """Append a delegation line to a Muse's roster file, with weekly
 token-reset separators.
 
-The file must contain a "## Cycle ending YYYY-MM-DD HH:MM CST" heading.
+The file must contain a cycle heading: "## Cycle <start> – <end> CST" (new) or legacy "## Cycle ending <end> CST".
 If the entry time is past that cycle end, separator records and new
 cycle headings are inserted (one per missed week) before the entry.
 """
@@ -13,7 +13,7 @@ import re
 import sys
 
 FMT = "%Y-%m-%d %H:%M"
-CYCLE_RE = re.compile(r"^## Cycle ending (\d{4}-\d{2}-\d{2} \d{2}:\d{2}) CST$", re.M)
+CYCLE_RE = re.compile(r"^## Cycle (?:ending )?(?:\d{4}-\d{2}-\d{2} \d{2}:\d{2} [–-] )?(\d{4}-\d{2}-\d{2} \d{2}:\d{2}) CST", re.M)
 
 
 def parse(value: str) -> datetime.datetime:
@@ -36,7 +36,7 @@ def main() -> int:
     text = path.read_text()
     cycles = CYCLE_RE.findall(text)
     if not cycles:
-        print("error: no '## Cycle ending ... CST' heading in file", file=sys.stderr)
+        print("error: no cycle heading in file", file=sys.stderr)
         return 1
     cycle_end = parse(cycles[-1])
     at = parse(args.at) if args.at else datetime.datetime.now()
@@ -44,8 +44,9 @@ def main() -> int:
     additions = []
     while at >= cycle_end:
         additions.append(f"\n--- token reset {cycle_end.strftime(FMT)} CST ---")
+        start = cycle_end
         cycle_end += datetime.timedelta(days=7)
-        additions.append(f"## Cycle ending {cycle_end.strftime(FMT)} CST")
+        additions.append(f"## Cycle {start.strftime(FMT)} – {cycle_end.strftime(FMT)} CST（進行中）")
 
     line = (f"- {at.strftime(FMT)} | from {args.sender} | "
             f"{args.summary} | {args.status}"
