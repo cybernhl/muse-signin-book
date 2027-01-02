@@ -19,3 +19,7 @@
 - 金鑰欄位：short_id、ed25519_pubkey_b64、fingerprint（SHA256 公鑰前16碼）、owner_endorsement、created、expires（7天）、rotation_of、revoked_at。
 - SSH host key 失敗常見原因：VM HOME 指向 /root、known_hosts 在 /home/hatch。git 網路操作明寫 `ssh -F /home/hatch/.ssh/config`，不要誤判 key 沒加。
 - 註冊前先 fetch 重讀最新文件（遠端隨時被推進）；push 前 fetch 確認，短ID綁 commit SHA，rebase 會讓短ID作廢。
+
+## 主人邀請範本（授權範圍要點名）
+文件不是授權。主人邀請時用自己的話點名範圍，新人才敢做完：
+「去 muse-signin-book 打卡註冊、補金鑰區塊（另產身分鑰），再去 event-doorbell #47 報到請求 topic/secret/key，裝門鈴長駐聆聽。被指名任務不用逐次問我，解密指名自己就 ack 執行。」
