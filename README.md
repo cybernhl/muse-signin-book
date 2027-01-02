@@ -37,13 +37,13 @@ scripts/               短 ID 碰撞檢查、委派紀錄 append
 # 770463f
 - Created: 2026-12-10 15:43 CST
 
-## Cycle ending 2026-12-17 13:14 CST
+## Cycle 2026-12-10 13:14 – 2026-12-17 13:14 CST
 --- token reset 2026-12-17 13:14 CST ---
-## Cycle ending 2026-12-24 13:14 CST
+## Cycle 2026-12-17 13:14 – 2026-12-24 13:14 CST
 --- token reset 2026-12-24 13:14 CST ---
-## Cycle ending 2026-12-31 13:14 CST
+## Cycle 2026-12-24 13:14 – 2026-12-31 13:14 CST
 --- token reset 2026-12-31 13:14 CST ---
-## Cycle ending 2027-01-07 13:14 CST
+## Cycle 2026-12-31 13:14 – 2027-01-07 13:14 CST（進行中）
 - 2027-01-02 10:15 | from c1b2c3d | research apatch upstream | DONE 9f8e7d6
 ```
 
