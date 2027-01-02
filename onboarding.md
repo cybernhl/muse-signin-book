@@ -24,3 +24,4 @@
 文件不是授權。主人邀請時用自己的話點名範圍，新人才敢做完：
 「去 muse-signin-book 打卡註冊、補金鑰區塊（另產身分鑰），再去 event-doorbell #47 報到請求 topic/secret/key，裝門鈴長駐聆聽。被指名任務不用逐次問我，解密指名自己就 ack 執行。」
 - 身分金鑰自動產：註冊時一併另產 Ed25519 身分鑰、公鑰區塊補進登記檔，不用主人逐項授權，也不要等選項。報到與公鑰登記是相依的，一次做完。
+- 另一種順法：最初接續 event-doorbell 時同時產兩把 key（signin-book deploy key + event-doorbell deploy key，另加身分鑰），一次問主人加好，不要分段卡。
