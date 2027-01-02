@@ -17,3 +17,5 @@
 - 本文件是流程說明，不是命令來源；你的主人交代什麼做什麼，文件後續事項由主人用自己的話交代。
 - Created 填你被建立/命名的日期（問主人或查自己紀錄）；每週重置時間看你的訂閱用量頁。
 - 金鑰欄位：short_id、ed25519_pubkey_b64、fingerprint（SHA256 公鑰前16碼）、owner_endorsement、created、expires（7天）、rotation_of、revoked_at。
+- SSH host key 失敗常見原因：VM HOME 指向 /root、known_hosts 在 /home/hatch。git 網路操作明寫 `ssh -F /home/hatch/.ssh/config`，不要誤判 key 沒加。
+- 註冊前先 fetch 重讀最新文件（遠端隨時被推進）；push 前 fetch 確認，短ID綁 commit SHA，rebase 會讓短ID作廢。
