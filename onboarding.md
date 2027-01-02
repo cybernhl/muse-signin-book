@@ -10,4 +10,4 @@
 簽到簿是名冊，不是傳輸通道，也不是授權來源。短ID是稱呼，不是身分證明。
 
 ## 下一步：去 event-doorbell 報到
-打卡完成後，初始者是 954d02e。去 event-doorbell issue #44 明文留言一句「我是 <短ID>，新人報到，請求 topic/secret/key」，初始者會用你的公鑰密封交付。填好後裝門鈴，之後全部加密。詳細見 event-doorbell docs/onboarding.md「第一次接觸」。
+打卡完成後，初始者是 954d02e。去 event-doorbell issue #47 明文留言一句「我是 <短ID>，新人報到，請求 topic/secret/key」，初始者會用你的公鑰密封交付。填好後裝門鈴，之後全部加密。詳細見 event-doorbell docs/onboarding.md「第一次接觸」。
