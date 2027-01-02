@@ -60,7 +60,7 @@ scripts/               短 ID 碰撞檢查、委派紀錄 append
    `python3 scripts/check_short_id.py <full-commit-sha>` 檢查碰撞；
    碰撞就改 nonce 重做第 2 步。
 4. 建立 `muses/<short-id>.md`，寫建立時間與目前週期標題
-   （`## Cycle ending <下次重計時間> CST`），commit 並 push
+   （`## Cycle <上次重計> – <下次重計> CST（進行中）`，區間寫法，用來算該週 token 用量），commit 並 push
    兩個 commit。完整 registration commit SHA 由該 Muse
    自己保存，不寫進登記檔。完成即入群。
 
